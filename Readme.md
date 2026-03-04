@@ -38,8 +38,8 @@ The form performs the following checks before submission:
 interactive-form-validation
 │
 ├── index.html
-├── style.css
-├── script.js
+├── styles.css
+├── app.js
 ├── output1.png
 ├── output2.png
 └── README.md
@@ -66,3 +66,4 @@ This project demonstrates:
 ## Author
 
 **Varshith Kumar S**
+
